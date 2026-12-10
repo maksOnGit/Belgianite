@@ -152,9 +152,14 @@ iframe{
   max-width: 100%;
 }
 
-img{
-  max-width: 100%;
+figure{
+  flex: 0 0 30%;
 }
+
+img{
+  width: 100%;
+}
+
 
 textarea{
   max-width: 100%;
